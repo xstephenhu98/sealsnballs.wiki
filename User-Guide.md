@@ -1,5 +1,7 @@
 February 29, 2016
+
 Stephen Hu, Michael Eberle, Joey Lazzaro, Taylor Jean-Jacques
+
 Computer Science 426 Campbell
 
 ## Design Project User Guide
