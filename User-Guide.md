@@ -17,3 +17,7 @@ Computer Science 426 Campbell
 ## Game Rules
 
 The object of the game is to bounce the beach ball on as many seals’ heads as possible as the move across the screen. The game begins with a falling beach ball on the left side of the screen. As the ball falls, click anywhere on the screen to bounce the ball back up. As seals move across the screen, time your clicks so that the ball lands on a seal heads and not the ground. If the ball hits the ground, or a seal is not hit on the head with the ball as it slides across the screen, the game is over. A point is gained each time the beach ball hits a seal’s head and your total score is recorded in the end. To view a list of high scores, return to the landing page and click the High Scores button.
+
+## What works and does not work
+
+The ball, seals, and scores are all dynamically moving and updating. However, when a game ends, there seems to be an error passing the score into the database. This causes the PopupWindow that contains the highest scores to malfunction; however, please check the code if you would like to see our efforts.
